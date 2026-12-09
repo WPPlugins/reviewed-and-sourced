@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "reviewed-and-sourced/review-box",
+	"title": "Review box",
+	"category": "widgets",
+	"icon": "yes-alt",
+	"description": "Shows who reviewed this article, their credentials and the review date.",
+	"textdomain": "reviewed-and-sourced",
+	"supports": { "html": false }
+}
